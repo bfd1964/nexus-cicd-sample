@@ -13,6 +13,7 @@ threatmodeler:
 # Only changes to these paths run the check. Other pull requests get a
 # "No architectural change" comment and the agent doesn't run.
 architectural_paths:
+  - infra/**
   - app/Dockerfile
   - app/package.json
   - app/src/**
